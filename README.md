@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Cevriye 👋
+QA Tester based in the UK.
 
-<!--
-**CevriyeTurkmen/CevriyeTurkmen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- QA Tester
+- Learning Test Automation with Playwright
+- Interested in AI in Testing
+- Exploring Cyber Security and Security Testing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech & Tools
+
+- Java
+- Playwright
+- TypeScript  
+- Selenium
+- API Testing
+- Postman
+- Jira
+- GitHub
+
+
+## Current Focus
+
+- Hackathon Project
+- Playwright Automation
+- AI-assisted Testing
+
+## Connect
+
+GitHub: @CevriyeTurkmen
