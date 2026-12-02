@@ -3,11 +3,12 @@ QA Tester based in the UK.
 
 ## About Me
 
-- QA Tester
-- Learning Test Automation with Playwright
-- Interested in AI in Testing
-- Exploring Cyber Security and Security Testing
-
+- Automation Tester
+- Experienced with Java and Selenium
+- Exploring Playwright with TypeScript
+- Interested in AI-powered Testing
+- Learning Cyber Security and Security Testing
+  
 ## Tech & Tools
 
 - Java
